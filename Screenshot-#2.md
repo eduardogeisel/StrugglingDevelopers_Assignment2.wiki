@@ -1,1 +1,1 @@
-![](https://github.com/geiselperese/StrugglingDevelopers_Assignment2/blob/a30adf04c9fd2e505dfe62b13729a93e3ec6e312/src/main/webapp/resources/screenshot2_epe_07.JPG)
+![](https://github.com/geiselperese/StrugglingDevelopers_Assignment2/blob/main/src/main/webapp/resources/screenshot2_epe_07.JPG)
