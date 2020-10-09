@@ -1,0 +1,1 @@
+![](https://github.com/geiselperese/StrugglingDevelopers_Assignment2/blob/main/src/main/webapp/resources/screenshot1_cwu_18.PNG)
